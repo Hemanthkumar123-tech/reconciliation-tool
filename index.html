@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jay Prabha Medanta Patna | Case Reconciliation</title>
+<title>Medanta Super Specialty Hospital | Case Reconciliation</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232563eb'/%3E%3Cpath d='M42 18h16v24h24v16H58v24H42V58H18V42h24z' fill='white'/%3E%3C/svg%3E">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -81,7 +81,7 @@ tbody tr:hover{background:rgba(255,255,255,.045)}
 
 <header class="glass">
   <div class="eyebrow">✦ CASE RECONCILIATION SYSTEM</div>
-  <h1>Jay Prabha Medanta Super Specialty Hospital, Patna</h1>
+  <h1>Medanta Super Specialty Hospital</h1>
   <p class="subtitle">Monthly Case Reconciliation Dashboard</p>
 </header>
 
@@ -711,14 +711,14 @@ $("exportBtn").addEventListener("click",()=>{
     "Summary":r.summary,"All Records":r.all,"Matched Cases":r.matched,"Missing from 5C":r.clientMissing,
     "Missing from Client":r.fivecMissing,"Duplicates (info)":r.duplicates,"Not Compared":r.blanks,
     "Client Source Data":r.clientRows,"5C Source Data":r.fivecRows
-  },"Jay_Prabha_Medanta_Patna_Reconciliation.xlsx");
+  },"Medanta_Super_Specialty_Hospital_Reconciliation.xlsx");
 });
 
 $("exportCurrentBtn").addEventListener("click",()=>{
   if(!state.results)return;
   const names={summary:"Summary",all:"All_Records",matched:"Matched_Cases",clientMissing:"Missing_from_5C",fivecMissing:"Missing_from_Client",duplicates:"Duplicates",blanks:"Not_Compared"};
   const title=names[state.activeTab]||"Results";
-  downloadWorkbook({[title]:getTabRows(state.activeTab)},`Jay_Prabha_Medanta_Patna_${title}.xlsx`);
+  downloadWorkbook({[title]:getTabRows(state.activeTab)},`Medanta_Super_Specialty_Hospital_${title}.xlsx`);
 });
 
 function resetApp(){
